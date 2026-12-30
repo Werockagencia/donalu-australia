@@ -7,7 +7,8 @@ Base de prospectos y CRM para vender el café **Doña Lú** (finca Danubio, Arab
 - **Instrucciones para Claude:** [`CLAUDE.md`](CLAUDE.md)
 - **Mensajes por canal (EN/ES):** [`plantillas/mensajes.md`](plantillas/mensajes.md)
 - **Guía de arranque** (permisos, logística, costos, proyección 2027): [`docs/guia-arranque-australia.pdf`](docs/guia-arranque-australia.pdf)
-- **Kit de marca** (historia, manifiesto, tono, textos en inglés): [`docs/kit-marca-dona-lu.pdf`](docs/kit-marca-dona-lu.pdf)
+- **Marca Shade & Roots** (la marca propia, dic 2026): [`docs/marca-shade-and-roots.md`](docs/marca-shade-and-roots.md) · [manual en PDF](docs/manual-marca-shade-and-roots.pdf)
+- **Kit de marca de Doña Lú** (historia, manifiesto, tono, textos en inglés): [`docs/kit-marca-dona-lu.pdf`](docs/kit-marca-dona-lu.pdf)
 
 ## Cómo se usa
 
@@ -29,6 +30,8 @@ Base de prospectos y CRM para vender el café **Doña Lú** (finca Danubio, Arab
 
 ## Marca
 
-Doña Lú · *Café que se honra*. Verde #0F3B26, costal #D3BD93, papel #EEE5D2, tinta #1B1915, barro #9A4A2E, azul tinta #2B4C6F. Tipografías: Bitter, Archivo, Saira Stencil One. Manual completo: https://werockagencia.github.io/propuestas/donalu/marca/
+**Shade & Roots** es la marca propia para Australia: ver [`docs/marca-shade-and-roots.md`](docs/marca-shade-and-roots.md).
+
+Proveedor: Doña Lú · *Café que se honra*. Verde #0F3B26, costal #D3BD93, papel #EEE5D2, tinta #1B1915, barro #9A4A2E, azul tinta #2B4C6F. Tipografías: Bitter, Archivo, Saira Stencil One. Manual completo: https://werockagencia.github.io/propuestas/donalu/marca/
 
 Hecho por We Rock · werock.space

@@ -10,12 +10,14 @@ Léelo completo antes de actuar. Lo que está aquí es la fuente de verdad.
 
 ## Qué vendemos
 
+> **Actualización 30 dic 2026: la marca propia es Shade & Roots.** La escogieron DH y KV. Para cualquier pieza, etiqueta o página usa [`docs/marca-shade-and-roots.md`](docs/marca-shade-and-roots.md) y no el kit de Doña Lú. Lo que sigue describe el café de Doña Lú y el plan inicial de la prueba.
+
 Café **Doña Lú**, de una finca familiar en Arabia, Risaralda (Eje Cafetero, Colombia). Marca: *Café que se honra*. Tres cafés de la finca Danubio: **Lavado** (limpio y brillante), **Honey** (dulce, con cuerpo) y **Natural** (frutal y profundo). 100 % arábica, tostado en grano, bolsas de 250 g y 500 g. También kits de regalo (cesta o caja de madera pino con termo), útiles para regalos de empresa.
 
 - Precio de proveedor (Doña Lú a Juan Carlos): COP 15.000 + IVA 5 % la bolsa de 250 g; COP 28.000 + IVA la de 500 g.
 - Precio de venta de referencia en Australia: AUD 18–24 la bolsa de 250 g al público; ≈ AUD 14 a cafés y tiendas.
 - Fase 1 (viaje a Colombia 10 dic 2026 – 10 ene 2027): **40 bolsas de 250 g** (20 por persona, 10 kg en total) en maleta, declaradas como mercancía comercial con factura de Doña Lú. Reparto sugerido: 14 Lavado, 13 Honey, 13 Natural. Preventa online antes de regresar. Fase 2: courier (cajas de 10–12 kg). Fase 3: carga aérea / café verde.
-- Decisión clave el **30 abr 2027**: seguir o no, y si se mantiene la marca Doña Lú o se pasa a marca propia con Doña Lú como primera finca.
+- Decisión clave el **30 abr 2027**: seguir o no con el negocio. (La marca ya se decidió: Shade & Roots.)
 - Documentos: `docs/guia-arranque-australia.pdf` (permisos, logística, costos, proyección 2027) y `docs/kit-marca-dona-lu.pdf` (historia, manifiesto, tono, textos en inglés).
 
 ## Cómo está organizado
@@ -27,7 +29,7 @@ data/schema.md        Campos, categorías, estados y prioridades.
 data/_fuentes/        JSON crudos de investigación por categoría (no editar a mano).
 tools/merge.cjs       Une _fuentes → prospectos.json (dedupe, slugs, prioridad).
 plantillas/           Mensajes en inglés por canal y guion de visita.
-docs/                 Guía de arranque y kit de marca.
+docs/                 Guía de arranque, marca Shade & Roots (manual y resumen) y kit de Doña Lú.
 ```
 
 ## Reglas para cualquier Claude que trabaje aquí
@@ -88,6 +90,7 @@ En el CRM, la vista **Pipeline** muestra una columna por estado: se arrastra una
 - **Tareas y cronograma (Asana):** proyecto "Doña Lu - Australia" — https://app.asana.com/1/982337099972350/project/1220922552672418/list/1220922521095016
 - **Plan y benchmarking:** https://claude.ai/artifact/DbiaAxdUNXi9L51ZZQpQwX
 - **CRM:** https://werockagencia.github.io/donalu-australia/crm/
+- **Archivos de marca Shade & Roots (Google Drive, acceso del equipo):** https://drive.google.com/drive/folders/1DhaCwX9AkFXWDyJDc7eCq_0m5AC2Q1op
 
 ## Contactos
 

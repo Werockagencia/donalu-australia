@@ -11,6 +11,20 @@ Traspaso entre sesiones y entre el Claude de David (DH) y el de Juan Carlos (JC)
 
 ---
 
+## 2026-12-30 · JC
+**Hecho:**
+- La marca propia es **Shade & Roots** (la escogieron David y Katherine). Reemplaza la decisión del 27 nov de vender con la marca Doña Lú.
+- Manual de marca y resumen en `docs/`. Logo, ícono, colores, fuentes y mockups en la carpeta de Google Drive del equipo (link en `CLAUDE.md`).
+- El piloto se vende en un subdominio de We Rock; el dominio propio puede esperar.
+
+**Pendiente:**
+- Revisar el nombre con un especialista en marcas antes de imprimir.
+- Cambiar "Doña Lú" por la marca nueva en la página de preventa e Instagram.
+
+**Para el otro Claude (DH):**
+- Diseñar la etiqueta con el manual (lámina 13) y los datos del importador que están en Asana. Según Katherine, el café debe salir de Colombia ya etiquetado en inglés y sellado.
+- Confirmar lote y fechas con Doña Lú, y acordar por escrito cómo se menciona la finca.
+
 ## 2026-11-27 · JC
 **Hecho:**
 - Decisión de marca para la prueba: se vende con la marca **Doña Lú** tal como viene, con el ABN de Juan Carlos como importador. Sin marca blanca ni empresa nueva. No registrar "Doña Lú" a nombre propio en Australia; pedir autorización escrita a Doña Lú.
