@@ -3,7 +3,7 @@
 La marca propia del café en Australia. La escogieron David y Katherine el 30 dic 2026. Este documento es para que todos los Claude trabajen con lo mismo.
 
 - **Idioma de la marca: inglés australiano** (colour, not color). Etiqueta, web, redes, manual y archivos van en inglés. Este resumen interno sigue en español.
-- **Manual en inglés (15 láminas):** [`shade-and-roots-brand-guidelines.pdf`](shade-and-roots-brand-guidelines.pdf)
+- **Manual en inglés (15 láminas):** [`shade-and-roots-brand-guidelines.pdf`](shade-and-roots-brand-guidelines.pdf). La versión del Drive tiene una página más, la 16, con el mood board. No va en este repo porque es público y usa fotos de terceros, solo para uso interno.
 - **Archivos finales (fuente principal):** carpeta de Google Drive, con acceso para JC, DH y KV: https://drive.google.com/drive/folders/1DhaCwX9AkFXWDyJDc7eCq_0m5AC2Q1op
 - No copies logos a este repo. Si cambia un archivo, se reemplaza en el Drive.
 
