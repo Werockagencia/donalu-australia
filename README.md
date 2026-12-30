@@ -7,7 +7,7 @@ Base de prospectos y CRM para vender el café **Doña Lú** (finca Danubio, Arab
 - **Instrucciones para Claude:** [`CLAUDE.md`](CLAUDE.md)
 - **Mensajes por canal (EN/ES):** [`plantillas/mensajes.md`](plantillas/mensajes.md)
 - **Guía de arranque** (permisos, logística, costos, proyección 2027): [`docs/guia-arranque-australia.pdf`](docs/guia-arranque-australia.pdf)
-- **Marca Shade & Roots** (la marca propia, dic 2026): [`docs/marca-shade-and-roots.md`](docs/marca-shade-and-roots.md) · [manual en PDF](docs/manual-marca-shade-and-roots.pdf)
+- **Marca Shade & Roots** (la marca propia, dic 2026): [`docs/marca-shade-and-roots.md`](docs/marca-shade-and-roots.md) · [manual en PDF, en inglés](docs/shade-and-roots-brand-guidelines.pdf)
 - **Kit de marca de Doña Lú** (historia, manifiesto, tono, textos en inglés): [`docs/kit-marca-dona-lu.pdf`](docs/kit-marca-dona-lu.pdf)
 
 ## Cómo se usa

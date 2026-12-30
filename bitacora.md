@@ -16,6 +16,7 @@ Traspaso entre sesiones y entre el Claude de David (DH) y el de Juan Carlos (JC)
 - La marca propia es **Shade & Roots** (la escogieron David y Katherine). Reemplaza la decisión del 27 nov de vender con la marca Doña Lú.
 - Manual de marca y resumen en `docs/`. Logo, ícono, colores, fuentes y mockups en la carpeta de Google Drive del equipo (link en `CLAUDE.md`).
 - El piloto se vende en un subdominio de We Rock; el dominio propio puede esperar.
+- **Idioma de la marca: inglés australiano.** El manual y todos los archivos del Drive ya están en inglés y reemplazan la versión en español. El manual del repo ahora es `docs/shade-and-roots-brand-guidelines.pdf`.
 
 **Pendiente:**
 - Revisar el nombre con un especialista en marcas antes de imprimir.

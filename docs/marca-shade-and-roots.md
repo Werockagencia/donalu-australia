@@ -2,12 +2,13 @@
 
 La marca propia del café en Australia. La escogieron David y Katherine el 30 dic 2026. Este documento es para que todos los Claude trabajen con lo mismo.
 
-- **Manual (15 láminas):** [`manual-marca-shade-and-roots.pdf`](manual-marca-shade-and-roots.pdf)
+- **Idioma de la marca: inglés australiano** (colour, not color). Etiqueta, web, redes, manual y archivos van en inglés. Este resumen interno sigue en español.
+- **Manual en inglés (15 láminas):** [`shade-and-roots-brand-guidelines.pdf`](shade-and-roots-brand-guidelines.pdf)
 - **Archivos finales (fuente principal):** carpeta de Google Drive, con acceso para JC, DH y KV: https://drive.google.com/drive/folders/1DhaCwX9AkFXWDyJDc7eCq_0m5AC2Q1op
 - No copies logos a este repo. Si cambia un archivo, se reemplaza en el Drive.
 
 ## Idea
-Raíces allá, Colombia. Sombra acá, Sydney. Valores: Origen, Calma, Cuidado.
+Frase: *Roots in Colombia. Shade in Sydney.* Valores: Origin, Calm, Care.
 
 ## Logo
 - **Logo:** las letras son el árbol. De SHADE salen las ramas y de ROOTS las raíces. COFFEE va abajo, entre dos puntos. Mínimo 30 mm o 140 px de ancho.
@@ -18,10 +19,10 @@ Raíces allá, Colombia. Sombra acá, Sydney. Valores: Origen, Calma, Cuidado.
 ## Colores
 | Color | HEX | RGB | CMYK (pedir prueba) | Uso |
 |---|---|---|---|---|
-| Oliva | #5E6B4E | 94 107 78 | 60 40 75 30 | Principal |
-| Arena | #E8DCC8 | 232 220 200 | 10 13 24 0 | Fondos |
-| Rosa | #EC717D | 236 113 125 | 0 69 38 0 | Acento |
-| Bosque | #3B4431 | 59 68 49 | 75 52 85 58 | Textos |
+| Olive (oliva) | #5E6B4E | 94 107 78 | 60 40 75 30 | Principal |
+| Sand (arena) | #E8DCC8 | 232 220 200 | 10 13 24 0 | Fondos |
+| Pink (rosa) | #EC717D | 236 113 125 | 0 69 38 0 | Acento |
+| Forest (bosque) | #3B4431 | 59 68 49 | 75 52 85 58 | Textos |
 
 ## Letras (Google Fonts)
 | Letra | Para qué |

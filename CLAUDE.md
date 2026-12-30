@@ -10,7 +10,7 @@ Léelo completo antes de actuar. Lo que está aquí es la fuente de verdad.
 
 ## Qué vendemos
 
-> **Actualización 30 dic 2026: la marca propia es Shade & Roots.** La escogieron DH y KV. Para cualquier pieza, etiqueta o página usa [`docs/marca-shade-and-roots.md`](docs/marca-shade-and-roots.md) y no el kit de Doña Lú. Lo que sigue describe el café de Doña Lú y el plan inicial de la prueba.
+> **Actualización 30 dic 2026: la marca propia es Shade & Roots.** El idioma de la marca es inglés australiano. La escogieron DH y KV. Para cualquier pieza, etiqueta o página usa [`docs/marca-shade-and-roots.md`](docs/marca-shade-and-roots.md) y no el kit de Doña Lú. Lo que sigue describe el café de Doña Lú y el plan inicial de la prueba.
 
 Café **Doña Lú**, de una finca familiar en Arabia, Risaralda (Eje Cafetero, Colombia). Marca: *Café que se honra*. Tres cafés de la finca Danubio: **Lavado** (limpio y brillante), **Honey** (dulce, con cuerpo) y **Natural** (frutal y profundo). 100 % arábica, tostado en grano, bolsas de 250 g y 500 g. También kits de regalo (cesta o caja de madera pino con termo), útiles para regalos de empresa.
 
