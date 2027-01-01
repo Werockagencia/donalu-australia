@@ -17,6 +17,7 @@ Café **Doña Lú**, de una finca familiar en Arabia, Risaralda (Eje Cafetero, C
 - Precio de proveedor (Doña Lú a Juan Carlos): COP 15.000 + IVA 5 % la bolsa de 250 g; COP 28.000 + IVA la de 500 g.
 - Precio de venta de referencia en Australia: AUD 18–24 la bolsa de 250 g al público; ≈ AUD 14 a cafés y tiendas.
 - Fase 1 (viaje a Colombia 10 dic 2026 – 10 ene 2027): **40 bolsas de 250 g** (20 por persona, 10 kg en total) en maleta, declaradas como mercancía comercial con factura de Doña Lú. Reparto sugerido: 14 Lavado, 13 Honey, 13 Natural. Preventa online antes de regresar. Fase 2: courier (cajas de 10–12 kg). Fase 3: carga aérea / café verde.
+- **Actualización 31 dic 2026:** el precio de venta del piloto, la cantidad, la mezcla y grano o molido **siguen sin definir**; solo se han conversado (ver `bitacora.md`). El piloto va en bolsa blanca con etiqueta adhesiva y sticker legal aparte.
 - Decisión clave el **30 abr 2027**: seguir o no con el negocio. (La marca ya se decidió: Shade & Roots.)
 - Documentos: `docs/guia-arranque-australia.pdf` (permisos, logística, costos, proyección 2027) y `docs/kit-marca-dona-lu.pdf` (historia, manifiesto, tono, textos en inglés).
 

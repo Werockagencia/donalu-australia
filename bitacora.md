@@ -11,6 +11,28 @@ Traspaso entre sesiones y entre el Claude de David (DH) y el de Juan Carlos (JC)
 
 ---
 
+## 2026-12-31 · JC
+**Hecho (resumen del grupo de WhatsApp Shade & Roots, 30–31 dic):**
+- Piloto en **bolsa blanca** con etiqueta adhesiva que se imprime en papelería.
+- Etiqueta: dirección **"Arco"** con los ajustes de JC (arco 14 % más pequeño, rótulos en minúscula). JC aprobó la etiqueta sola, frente y reverso.
+- Los datos del importador van en un **sticker legal aparte** (la ley australiana exige nombre y dirección del importador en el empaque).
+- Póster A2 dentro de la caja ("Grown in the shade. Rooted in Risaralda."); recomendada la versión de fotoserigrafía.
+- Referencia de Instagram: Cofinet (@cofi_net), importador colombiano de café verde para tostadores en Australia.
+
+**Pendiente (nada de esto está decidido):**
+- **Precio de venta:** hay varias propuestas en conversación, ninguna aprobada. Las cifras están en Asana y en el Project de JC, no aquí (repo público).
+- **Cantidad y mezcla:** 40 bolsas (20 Lavado, 10 Honey, 10 Natural) o una primera tanda de 10 Natural y 10 Honey. La regla permite hasta 10 kg de tostado por persona.
+- **Grano o molido:** KV recomienda casi todo en grano, o mitad y mitad.
+- **Costo real con Doña Lú** y forma de pago: sin confirmar.
+- **Exportación:** KV advierte que Shade & Roots no tiene registro de exportador en la Federación. Confirmar si sale como equipaje de viajero o con Doña Lú como exportador.
+- Tostión cerca del **5 de enero** y entrega a tiempo.
+- Faltan la altura exacta y el puntaje de taza de El Danubio. KV no puede hacer cata con notas.
+
+**Para el otro Claude (DH):**
+- No marcar ningún precio como definido en piezas ni en la página hasta que los tres lo aprueben.
+- Confirmar con Doña Lú costo real, IVA, forma de pago, fecha de tostión y si ellos exportan.
+- Pasarle a KV la altura y el puntaje de taza en cuanto Doña Lú los mande.
+
 ## 2026-12-30 · JC
 **Hecho:**
 - La marca propia es **Shade & Roots** (la escogieron David y Katherine). Reemplaza la decisión del 27 nov de vender con la marca Doña Lú.
