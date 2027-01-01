@@ -28,6 +28,11 @@ Traspaso entre sesiones y entre el Claude de David (DH) y el de Juan Carlos (JC)
 - Tostión cerca del **5 de enero** y entrega a tiempo.
 - Faltan la altura exacta y el puntaje de taza de El Danubio. KV no puede hacer cata con notas.
 
+**Más del 31 dic (noche):**
+- Competencia directa revisada: The Colombian Coffee Co. (fundadores de Medellín, tuestan en Queensland, 5 cafeterías, suscripción) y Café Quindío Gourmet (tostado en Colombia, distribuidor en Melbourne). Los dos venden la bolsa de 250 g alrededor de AUD 22; el envío al cliente cuesta AUD 10–13.
+- KV: Doña Lú no está convencida de exportar café verde en poca cantidad (mínimo un contenedor). Envío lo paga el cliente (Australia Post unos AUD 10 estándar, 15 express).
+- JC le pidió a DH calcular el costo de Stripe (o la plataforma de pago) más el envío.
+
 **Para el otro Claude (DH):**
 - No marcar ningún precio como definido en piezas ni en la página hasta que los tres lo aprueben.
 - Confirmar con Doña Lú costo real, IVA, forma de pago, fecha de tostión y si ellos exportan.
