@@ -33,6 +33,8 @@ Traspaso entre sesiones y entre el Claude de David (DH) y el de Juan Carlos (JC)
 - KV: Doña Lú no está convencida de exportar café verde en poca cantidad (mínimo un contenedor). Envío lo paga el cliente (Australia Post unos AUD 10 estándar, 15 express).
 - JC le pidió a DH calcular el costo de Stripe (o la plataforma de pago) más el envío.
 
+**Competidores directos en Australia (revisados el 31 dic):** Café Grato (Quindío, Castillo Honey a AUD 29 / 250 g), El Rocío Farm (tuesta en Sídney, AUD 28), Opitas (Huila, AUD 18–21, vende también verde), El Camino (AUD 25), Willy's Beans (desde AUD 22). Casi todos tuestan en Australia. El Rocío y Opitas muestran que sí se puede traer café verde en poca cantidad.
+
 **Para el otro Claude (DH):**
 - No marcar ningún precio como definido en piezas ni en la página hasta que los tres lo aprueben.
 - Confirmar con Doña Lú costo real, IVA, forma de pago, fecha de tostión y si ellos exportan.
